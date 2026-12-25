@@ -1,0 +1,48 @@
+{
+  "success": true,
+  "result": {
+    "items": [
+      {
+        "musicalId": 100000001,
+        "videoUrl": "https://github.io",
+        "title": "Film 1 #musically",
+        "likesNum": 120,
+        "commentsNum": 15,
+        "user": { "userId": 50001, "nickName": "Admin", "handle": "admin" }
+      },
+      {
+        "musicalId": 100000002,
+        "videoUrl": "https://github.io",
+        "title": "Film 2 #musically",
+        "likesNum": 240,
+        "commentsNum": 30,
+        "user": { "userId": 50001, "nickName": "Admin", "handle": "admin" }
+      },
+      {
+        "musicalId": 100000003,
+        "videoUrl": "https://github.io",
+        "title": "Film 3 #musically",
+        "likesNum": 310,
+        "commentsNum": 42,
+        "user": { "userId": 50001, "nickName": "Admin", "handle": "admin" }
+      },
+      {
+        "musicalId": 100000004,
+        "videoUrl": "https://github.io",
+        "title": "Film 4 #musically",
+        "likesNum": 89,
+        "commentsNum": 8,
+        "user": { "userId": 50001, "nickName": "Admin", "handle": "admin" }
+      },
+      {
+        "musicalId": 100000005,
+        "videoUrl": "https://github.io",
+        "title": "Film 5 #musically",
+        "likesNum": 512,
+        "commentsNum": 64,
+        "user": { "userId": 50001, "nickName": "Admin", "handle": "admin" }
+      }
+    ],
+    "nextPage": null
+  }
+}
