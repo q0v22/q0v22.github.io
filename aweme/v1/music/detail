@@ -1,0 +1,24 @@
+{
+  "status_code": 0,
+  "music_info": {
+    "id": 10001,
+    "id_str": "10001",
+    "title": "Moja Piosenka 1",
+    "author": "riko.ly",
+    "duration": 15,
+    "status": 1,
+    "user_count": 100,
+    "play_url": {
+      "uri": "https://q0v22.github.io/piosenka1.mp3",
+      "url_list": [
+        "https://q0v22.github.io/piosenka1.mp3"
+      ]
+    },
+    "cover_thumb": {
+      "uri": "https://q0v22.github.io/backgroundbutton.jpg",
+      "url_list": [
+        "https://q0v22.github.io/backgroundbutton.jpg"
+      ]
+    }
+  }
+}
