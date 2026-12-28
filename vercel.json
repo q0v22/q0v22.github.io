@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/(.*)",
-      "destination": "https://workers.dev"
+      "destination": "https://m.tutajfabio.workers.dev"
     }
   ]
 }
