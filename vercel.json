@@ -1,7 +1,8 @@
 {
-  "rewrites": [
-    { "source": "/", "destination": "/index.html" },
-    { "source": "/aweme/(.*)", "destination": "/aweme/$1" },
-    { "source": "/(.*)", "destination": "/api/index.js" }
+  "routes": [
+    { "src": "^/$", "dest": "/index.html" },
+    { "src": "^/aweme/(.*)", "dest": "/aweme/$1" },
+    { "src": "^/(.*\\.mp4|.*\\.jpg|.*\\.mp3)$", "dest": "/$1" },
+    { "src": "/(.*)", "dest": "/api/index.js" }
   ]
 }
