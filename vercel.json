@@ -2,6 +2,8 @@
   "routes": [
     { "src": "^/$", "dest": "/index.html" },
     { "src": "^/aweme/(.*)", "dest": "/aweme/$1" },
+    { "src": "^/rest/v2/feeds/(.*)", "dest": "/rest/v2/feeds/$1" },
+    { "src": "^/rest/v2/music/(.*)", "dest": "/rest/v2/music/$1" },
     { "src": "^/(.*\\.mp4|.*\\.jpg|.*\\.mp3)$", "dest": "/$1" },
     { "src": "/(.*)", "dest": "/api/index.js" }
   ]
