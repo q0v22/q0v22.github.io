@@ -1,8 +1,7 @@
 {
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "https://m.tutajfabio.workers.dev"
-    }
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/aweme/(.*)", "destination": "/aweme/$1" },
+    { "source": "/(.*)", "destination": "/api/index.js" }
   ]
 }
