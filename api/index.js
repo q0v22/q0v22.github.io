@@ -1,12 +1,30 @@
+
 export default function handler(req, res) {
   const url = req.url || "";
+
   console.log("HIT:", req.method, url);
 
-  res.setHeader('Content-Type', 'application/json');
-  res.setHeader('token', 'a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6');
-  res.setHeader('Set-Cookie', 'sessionid=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6; Path=/');
+  // Diagnostyka bez ujawniania danych logowania
+  if (url.includes("/passport/v2/login")) {
+    const body = req.body || {};
 
-  if (url.includes('/product/list')) {
+    console.log("LOGIN BODY FIELDS:", Object.keys(body));
+    console.log("LOGIN BODY TYPES:", Object.fromEntries(
+      Object.entries(body).map(([key, value]) => [
+        key,
+        typeof value
+      ])
+    ));
+  }
+
+  res.setHeader("Content-Type", "application/json");
+  res.setHeader("token", "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6");
+  res.setHeader(
+    "Set-Cookie",
+    "sessionid=a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6; Path=/"
+  );
+
+  if (url.includes("/product/list")) {
     return res.status(200).json({
       success: true,
       result: []
@@ -23,25 +41,13 @@ export default function handler(req, res) {
     handle: "riko.ly",
     userName: "riko.ly",
     unique_id: "riko.ly",
-    email: "riko@musical.ly",
-    phone: "+48123456789",
-    mobile: "+48123456789",
-    countryCode: "PL",
-    region: "PL",
-    avatarUrl: "https://github.io",
-    avatarThumb: "https://github.io",
-    avatarMedium: "https://github.io",
-    avatarLarge: "https://github.io",
+    avatarUrl: "https://q0v22.github.io/backgroundbutton.jpg",
     bio: "Musical.ly revival account",
     signature: "Musical.ly revival account",
-    gender: 1,
-    birthday: "2000-01-01",
     isNewUser: false,
     verified: false,
     isPrivate: false,
     status: 1,
-    createTime: 1516665600000,
-    updateTime: 1516665600000,
     followerCount: 100,
     followingCount: 10,
     videoCount: 5,
